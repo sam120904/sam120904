@@ -10,14 +10,16 @@
 
 ### 🛠 Tech Stack
 
-| Category      | Technologies                   |
-| :------------ | :----------------------------- |
-| **Languages** | JavaScript, TypeScript, Python |
-| **Frontend**  | React, Vite, Tailwind CSS      |
-| **Backend**   | Node.js, Express, Django       |
-| **Database**  | MongoDB, Firebase              |
-| **Tools**     | Git, AWS, OpenRouter API       |
-| **Portfolio Skills** | C++, Flutter, GitHub, YOLOv8, Pandas, Scikit-learn, TensorFlow, Seaborn |
+| Category         | Technologies                                         |
+| :--------------- | :--------------------------------------------------- |
+| Languages        | Python, JavaScript, TypeScript, C++, SQL, Dart       |
+| AI / ML          | TensorFlow, Scikit-learn, YOLOv8, OpenRouter API     |
+| Data & Analytics | Pandas, Seaborn                                      |
+| Frontend         | React, Vite, Tailwind CSS                            |
+| Backend          | Node.js, Express, Django                             |
+| Mobile           | Flutter                                              |
+| Databases        | MongoDB, Firebase                                    |
+| Tools & Cloud    | Git, GitHub, AWS                                     |
 
 ---
 
