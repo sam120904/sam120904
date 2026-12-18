@@ -10,13 +10,11 @@
 
 ### 🛠 Tech Stack
 
-| Category      | Technologies                   |
-| :------------ | :----------------------------- |
-| **Languages** | JavaScript, TypeScript, Python |
-| **Frontend**  | React, Vite, Tailwind CSS      |
-| **Backend**   | Node.js, Express, Django       |
-| **Database**  | MongoDB, Firebase              |
-| **Tools**     | Git, AWS, OpenRouter API       |
+| Category                   | Technologies                                      |
+| :------------------------- | :------------------------------------------------ |
+| **Comfort Zone**           | C++, Django, Flutter, Firebase, React, GitHub, YOLOv8 |
+| **Deepening Knowledge**    | Node.js, Express, MongoDB                         |
+| **Next on the Roadmap**    | Pandas, Scikit-learn, TensorFlow, Seaborn          |
 
 ---
 
